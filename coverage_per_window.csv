@@ -1,0 +1,4 @@
+window,executed,cumulative,coverage,mechanism
+1,986,986,70.42857142857143,time
+2,395,1381,98.64285714285714,time
+3,19,1400,100.0,time
